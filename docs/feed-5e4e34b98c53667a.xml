@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Daily Briefing, Sonntag, 29. November 2026</title>
+      <description>Themen heute: Vorwürfe gegenseitiger Sabotage bei Anthropic und Claude (TechCrunch, Hacker News); Parlamentswahl in Spanien und möglicher Rechtsruck (Zeit Online, Deutschlandfunk, Handelsblatt, FAZ); BSW-Parteitag verweigert AfD-Abgrenzung und droht Spaltung (Deutschlandfunk, Tagesschau, Spiegel, Handelsblatt); Deutsche Initiative gegen Palantir: Telekom und Rheinmetall planen Aufklärungsplattform (Heise, WirtschaftsWoche); Niedersachsens Ministerpräsident attackiert VW-Vorstand im Tarifstreit (Spiegel, FAZ); Britisches Parlament verlangt ungeschwärzten Sicherheitsbericht von Anthropic (The Decoder); Eskalation im Streit zwischen OpenAI und Apple durch Gegenklage (TechCrunch, Manager Magazin); Selenskyj weitet Medienzensur in der Ukraine aus (Zeit Online, Tagesschau, Spiegel, Handelsblatt); Netanjahu bietet Eisenkot Regierungsverhandlung im Rotationsmodell an (Deutschlandfunk, Tagesschau, Handelsblatt, Spiegel); Zunahme von Spionage und Sabotage an europäischer Infrastruktur (Deutschlandfunk, Spiegel, Handelsblatt). KI-generierte Zusammenfassung von Pressematerial.</description>
+      <pubDate>Sun, 29 Nov 2026 05:39:24 +0000</pubDate>
+      <guid isPermaLink="false">ep-2026-11-29</guid>
+      <enclosure url="https://github.com/Silas11/daily-briefing/releases/download/ep-2026-11-29/daily-briefing-2026-11-29.mp3" length="10878215" type="audio/mpeg"/>
+      <itunes:duration>1088</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Daily Briefing, Samstag, 28. November 2026</title>
       <description>Themen heute: Rentenreform: Schweitzers Alleingang spaltet die Koalition (Tagesschau, Deutschlandfunk, Spiegel, Zeit Online, Handelsblatt); SAP plant Abbau von über 10.000 Stellen und meldet Sicherheitsvorfall (FAZ, Handelsblatt, WirtschaftsWoche, Spiegel, Tagesschau, Manager Magazin, The Decoder); Bundeshaushalt 2027 und Begleitgesetze vom Bundestag beschlossen (Tagesschau, Deutschlandfunk, Handelsblatt, FAZ, Spiegel); Rheinmetall senkt Mittelfristziele und betrauert getötete Techniker (FAZ, WirtschaftsWoche, Handelsblatt, Manager Magazin); Tesla beantragt Übernahme des deutschen Maschinenbauers EMAG (Manager Magazin, WirtschaftsWoche, Handelsblatt); Eskalierender Rechtsstreit: OpenAI reicht Gegenklage gegen Apple ein (The Decoder, Zeit Online, Handelsblatt, Spiegel); Deutscher Arbeitsmarkt: Herbstbelebung bleibt aus (Tagesschau, FAZ, Zeit Online, Spiegel, Deutschlandfunk); Mercedes-Benz startet Abfindungsprogramm für Führungskräfte und Ingenieure (Handelsblatt, Spiegel); Anthropic: Volatile erste Handelswoche nach Börsengang (Tagesschau, Handelsblatt); US-Militär beschießt Handelsschiff im Golf von Oman (Tagesschau, Deutschlandfunk). KI-generierte Zusammenfassung von Pressematerial.</description>
       <pubDate>Sat, 28 Nov 2026 05:27:11 +0000</pubDate>
@@ -106,24 +115,6 @@
       <guid isPermaLink="false">ep-2026-11-16</guid>
       <enclosure url="https://github.com/Silas11/daily-briefing/releases/download/ep-2026-11-16/daily-briefing-2026-11-16.mp3" length="11660844" type="audio/mpeg"/>
       <itunes:duration>1166</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Daily Briefing, Sonntag, 15. November 2026</title>
-      <description>Themen heute: US-Friedensvorstoss fuer Ukraine (Deutschlandfunk, Tagesschau, Handelsblatt); Nvidia-Fuehrungswechsel nach Skandal (TechCrunch, Hacker News, Zeit Online, FAZ, Handelsblatt, Heise, WirtschaftsWoche); Machtkampf in der SPD-Spitze (Deutschlandfunk, Zeit Online, Tagesschau, Handelsblatt, Spiegel); Eskalation im Nahen Osten (Deutschlandfunk, Zeit Online, Spiegel, Handelsblatt, Tagesschau); Staatlicher Ausstieg bei der Meyer Werft (Manager Magazin, Handelsblatt, WirtschaftsWoche, Spiegel); Massives Flugchaos in den USA (Deutschlandfunk, FAZ, Spiegel, Tagesschau, Handelsblatt, WirtschaftsWoche, Zeit Online); Globale IT-Stoerung bei Microsoft-Diensten (Spiegel, Tagesschau, WirtschaftsWoche, Heise, FAZ, Manager Magazin); Anthropic IPO-Vorbereitungen und Claude Updates (The Decoder); Debatte um Selbstzahler-Termine bei Fachaerzten (Spiegel, Deutschlandfunk, Tagesschau); Hoehere Abschlaege bei Fruehrente geplant (Deutschlandfunk, Spiegel, FAZ). KI-generierte Zusammenfassung von Pressematerial.</description>
-      <pubDate>Sun, 15 Nov 2026 05:32:54 +0000</pubDate>
-      <guid isPermaLink="false">ep-2026-11-15</guid>
-      <enclosure url="https://github.com/Silas11/daily-briefing/releases/download/ep-2026-11-15/daily-briefing-2026-11-15.mp3" length="11487652" type="audio/mpeg"/>
-      <itunes:duration>1149</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Daily Briefing, Samstag, 14. November 2026</title>
-      <description>Themen heute: Skandal und Führungswechsel bei Nvidia (Deutschlandfunk, FAZ, TechCrunch, The Decoder, Tagesschau, Handelsblatt, Spiegel, Manager Magazin, WirtschaftsWoche); Geplantes Spitzentreffen von Trump, Putin und Xi (Deutschlandfunk, Tagesschau, Zeit Online, Handelsblatt, Spiegel); Weltweite Großstörung bei Microsoft-Onlinediensten (Deutschlandfunk, Tagesschau, FAZ, Manager Magazin, WirtschaftsWoche, Handelsblatt, Spiegel, Horizont); Eskalierender Tarif- und Standortkonflikt bei Mercedes-Benz (FAZ, Handelsblatt, Manager Magazin, Zeit Online); Geplanter Milliarden-Börsengang von Anthropic überzeichnet (Handelsblatt, The Decoder, Manager Magazin); Anthropic veröffentlicht Claude for Manufacturing und Code Update (Claude Code Releases, The Decoder); Stundenlanges Flugverbot in den USA wegen IT-Störung (Deutschlandfunk, Tagesschau, Spiegel, Zeit Online, FAZ, Heise, Hacker News, Handelsblatt); EU einigt sich auf Verhandlungsteam für Ukraine-Friedensgespräche (Deutschlandfunk, Zeit Online, Tagesschau, Handelsblatt, Spiegel); Einigung auf Bundeshaushalt 2027 und Warnung vor Finanzkrise (Deutschlandfunk, Spiegel, Tagesschau, FAZ); OpenAI bringt ChatGPT Wallet und Cybersecurity-Sparte (The Decoder, TechCrunch, OpenAI). KI-generierte Zusammenfassung von Pressematerial.</description>
-      <pubDate>Sat, 14 Nov 2026 05:42:01 +0000</pubDate>
-      <guid isPermaLink="false">ep-2026-11-14</guid>
-      <enclosure url="https://github.com/Silas11/daily-briefing/releases/download/ep-2026-11-14/daily-briefing-2026-11-14.mp3" length="10955277" type="audio/mpeg"/>
-      <itunes:duration>1095</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
