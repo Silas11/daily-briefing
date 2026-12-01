@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Daily Briefing, Dienstag, 1. Dezember 2026</title>
+      <description>Themen heute: US-Kongress befragt Nvidia-Chef Huang wegen Exportkontrollen (Deutschlandfunk, Tagesschau, Handelsblatt, Manager Magazin, Heise, TechCrunch); Anthropic und OpenAI plädieren für KI-Entwicklungsbremsen (Handelsblatt, Zeit Online, TechCrunch, Heise, The Decoder, Hacker News); Schwarz-rote Koalition ringt um EEG-Novelle und Netzpaket (Deutschlandfunk, Tagesschau, Spiegel, FAZ, Handelsblatt); Verhandlungen und Kritik am Kurs der Rentenreform (Deutschlandfunk, Tagesschau, Handelsblatt, Spiegel); Estland schließt Grenzübergänge nach Russland (Deutschlandfunk, Tagesschau, Spiegel); Machtwechsel in Spanien nach Parlamentswahl (Deutschlandfunk, Tagesschau, Handelsblatt); Deutsche Inflationsrate sinkt im November auf 2,6 Prozent (Deutschlandfunk, Tagesschau, Spiegel, Zeit Online, Handelsblatt); US-Regierung warnt Unternehmen vor Risiken in China (Deutschlandfunk, Spiegel, FAZ); Accenture übernimmt Mehrheit an VW-Forschungstochter IAV (WirtschaftsWoche, Handelsblatt, Manager Magazin); AWS kündigt eigene KI-Chips und Agenten-Software an (Heise, TechCrunch, The Decoder). KI-generierte Zusammenfassung von Pressematerial.</description>
+      <pubDate>Tue, 01 Dec 2026 05:33:03 +0000</pubDate>
+      <guid isPermaLink="false">ep-2026-12-01</guid>
+      <enclosure url="https://github.com/Silas11/daily-briefing/releases/download/ep-2026-12-01/daily-briefing-2026-12-01.mp3" length="11048534" type="audio/mpeg"/>
+      <itunes:duration>1105</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Daily Briefing, Sonntag, 29. November 2026</title>
       <description>Themen heute: Vorwürfe gegenseitiger Sabotage bei Anthropic und Claude (TechCrunch, Hacker News); Parlamentswahl in Spanien und möglicher Rechtsruck (Zeit Online, Deutschlandfunk, Handelsblatt, FAZ); BSW-Parteitag verweigert AfD-Abgrenzung und droht Spaltung (Deutschlandfunk, Tagesschau, Spiegel, Handelsblatt); Deutsche Initiative gegen Palantir: Telekom und Rheinmetall planen Aufklärungsplattform (Heise, WirtschaftsWoche); Niedersachsens Ministerpräsident attackiert VW-Vorstand im Tarifstreit (Spiegel, FAZ); Britisches Parlament verlangt ungeschwärzten Sicherheitsbericht von Anthropic (The Decoder); Eskalation im Streit zwischen OpenAI und Apple durch Gegenklage (TechCrunch, Manager Magazin); Selenskyj weitet Medienzensur in der Ukraine aus (Zeit Online, Tagesschau, Spiegel, Handelsblatt); Netanjahu bietet Eisenkot Regierungsverhandlung im Rotationsmodell an (Deutschlandfunk, Tagesschau, Handelsblatt, Spiegel); Zunahme von Spionage und Sabotage an europäischer Infrastruktur (Deutschlandfunk, Spiegel, Handelsblatt). KI-generierte Zusammenfassung von Pressematerial.</description>
       <pubDate>Sun, 29 Nov 2026 05:39:24 +0000</pubDate>
@@ -106,15 +115,6 @@
       <guid isPermaLink="false">ep-2026-11-18</guid>
       <enclosure url="https://github.com/Silas11/daily-briefing/releases/download/ep-2026-11-18/daily-briefing-2026-11-18.mp3" length="11464142" type="audio/mpeg"/>
       <itunes:duration>1146</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Daily Briefing, Montag, 16. November 2026</title>
-      <description>Themen heute: Affäre und Rückkehr-Debatte um Ex-Nvidia-Chef Jensen Huang (Spiegel, Zeit Online, TechCrunch, Handelsblatt, FAZ, Heise, WirtschaftsWoche, The Decoder); Machtkampf um die SPD-Führung (Deutschlandfunk, Zeit Online, Spiegel, Handelsblatt, Tagesschau); Estland schließt Grenze zu Russland nach Anschlagsversuch (Deutschlandfunk, Tagesschau, Spiegel); Fehlschlag bei Vulcan-Raketenstart zerstört Amazon-Satelliten (Deutschlandfunk, Heise, Handelsblatt, FAZ); Anthropic zeigt Claude Fable 5.2 und plant Börsengang (The Decoder, Heise, Spiegel, Handelsblatt); UN-Beratungen über Regulierung von KI-Waffensystemen (Deutschlandfunk, Handelsblatt); Massenproteste in Tschechien gegen Rundfunkreform (Deutschlandfunk, Tagesschau, Spiegel); Gegenseitige Luftangriffe im Ukraine-Krieg (Zeit Online, Tagesschau, Spiegel); Militärische Spannungen und Truppenaufstockung im Nahen Osten (Deutschlandfunk, Spiegel, Zeit Online); Folgen und Ursachen des US-Flugstopps (Deutschlandfunk, Spiegel, FAZ, Handelsblatt, WirtschaftsWoche). KI-generierte Zusammenfassung von Pressematerial.</description>
-      <pubDate>Mon, 16 Nov 2026 05:40:58 +0000</pubDate>
-      <guid isPermaLink="false">ep-2026-11-16</guid>
-      <enclosure url="https://github.com/Silas11/daily-briefing/releases/download/ep-2026-11-16/daily-briefing-2026-11-16.mp3" length="11660844" type="audio/mpeg"/>
-      <itunes:duration>1166</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

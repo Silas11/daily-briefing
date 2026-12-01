@@ -1,14 +1,5 @@
 [
  {
-  "tag": "ep-2026-11-16",
-  "title": "Daily Briefing, Montag, 16. November 2026",
-  "description": "Themen heute: Affäre und Rückkehr-Debatte um Ex-Nvidia-Chef Jensen Huang (Spiegel, Zeit Online, TechCrunch, Handelsblatt, FAZ, Heise, WirtschaftsWoche, The Decoder); Machtkampf um die SPD-Führung (Deutschlandfunk, Zeit Online, Spiegel, Handelsblatt, Tagesschau); Estland schließt Grenze zu Russland nach Anschlagsversuch (Deutschlandfunk, Tagesschau, Spiegel); Fehlschlag bei Vulcan-Raketenstart zerstört Amazon-Satelliten (Deutschlandfunk, Heise, Handelsblatt, FAZ); Anthropic zeigt Claude Fable 5.2 und plant Börsengang (The Decoder, Heise, Spiegel, Handelsblatt); UN-Beratungen über Regulierung von KI-Waffensystemen (Deutschlandfunk, Handelsblatt); Massenproteste in Tschechien gegen Rundfunkreform (Deutschlandfunk, Tagesschau, Spiegel); Gegenseitige Luftangriffe im Ukraine-Krieg (Zeit Online, Tagesschau, Spiegel); Militärische Spannungen und Truppenaufstockung im Nahen Osten (Deutschlandfunk, Spiegel, Zeit Online); Folgen und Ursachen des US-Flugstopps (Deutschlandfunk, Spiegel, FAZ, Handelsblatt, WirtschaftsWoche). KI-generierte Zusammenfassung von Pressematerial.",
-  "pubdate": "2026-11-16T05:40:58.790810+00:00",
-  "url": "https://github.com/Silas11/daily-briefing/releases/download/ep-2026-11-16/daily-briefing-2026-11-16.mp3",
-  "bytes": 11660844,
-  "duration": 1166
- },
- {
   "tag": "ep-2026-11-18",
   "title": "Daily Briefing, Mittwoch, 18. November 2026",
   "description": "Themen heute: Massives Datenleak erschüttert Deutsche Bank (Deutschlandfunk, Tagesschau, Spiegel, Handelsblatt, WirtschaftsWoche, Manager Magazin, Zeit Online); Nvidia lehnt Rückkehr von Jensen Huang trotz Rekordzahlen ab (Deutschlandfunk, WirtschaftsWoche, TechCrunch, FAZ, Tagesschau, Spiegel, Zeit Online, Manager Magazin, Handelsblatt, Hacker News); Koalitionsausschuss ringt um Stromsteuer und Entlastungen (Deutschlandfunk, Tagesschau, Spiegel, FAZ, Handelsblatt, Zeit Online); Serie technischer Störungen bei US-Behörden und Unternehmen (Deutschlandfunk, Zeit Online, Spiegel, Heise, Handelsblatt, Hacker News, Manager Magazin); Ukrainischer Angriff auf Krim-Brücke und US-Kritik (Deutschlandfunk, Tagesschau, Spiegel, Handelsblatt); USA verschärfen Ausfuhrregeln für KI-Chips (FAZ, The Decoder, Tagesschau, Manager Magazin); OpenAI kündigt GPT-6.2 Astra und Sol an (The Decoder, OpenAI); APEC-Gipfel in Shenzhen gestartet (Deutschlandfunk, Zeit Online, Handelsblatt); Machtwechsel im israelischen Parlament (Deutschlandfunk, Tagesschau, Handelsblatt, Spiegel); EU-Kommission hebt Wachstumsprognose für Deutschland an (FAZ, Tagesschau, Spiegel, Zeit Online). KI-generierte Zusammenfassung von Pressematerial.",
@@ -106,5 +97,14 @@
   "url": "https://github.com/Silas11/daily-briefing/releases/download/ep-2026-11-29/daily-briefing-2026-11-29.mp3",
   "bytes": 10878215,
   "duration": 1088
+ },
+ {
+  "tag": "ep-2026-12-01",
+  "title": "Daily Briefing, Dienstag, 1. Dezember 2026",
+  "description": "Themen heute: US-Kongress befragt Nvidia-Chef Huang wegen Exportkontrollen (Deutschlandfunk, Tagesschau, Handelsblatt, Manager Magazin, Heise, TechCrunch); Anthropic und OpenAI plädieren für KI-Entwicklungsbremsen (Handelsblatt, Zeit Online, TechCrunch, Heise, The Decoder, Hacker News); Schwarz-rote Koalition ringt um EEG-Novelle und Netzpaket (Deutschlandfunk, Tagesschau, Spiegel, FAZ, Handelsblatt); Verhandlungen und Kritik am Kurs der Rentenreform (Deutschlandfunk, Tagesschau, Handelsblatt, Spiegel); Estland schließt Grenzübergänge nach Russland (Deutschlandfunk, Tagesschau, Spiegel); Machtwechsel in Spanien nach Parlamentswahl (Deutschlandfunk, Tagesschau, Handelsblatt); Deutsche Inflationsrate sinkt im November auf 2,6 Prozent (Deutschlandfunk, Tagesschau, Spiegel, Zeit Online, Handelsblatt); US-Regierung warnt Unternehmen vor Risiken in China (Deutschlandfunk, Spiegel, FAZ); Accenture übernimmt Mehrheit an VW-Forschungstochter IAV (WirtschaftsWoche, Handelsblatt, Manager Magazin); AWS kündigt eigene KI-Chips und Agenten-Software an (Heise, TechCrunch, The Decoder). KI-generierte Zusammenfassung von Pressematerial.",
+  "pubdate": "2026-12-01T05:33:03.980043+00:00",
+  "url": "https://github.com/Silas11/daily-briefing/releases/download/ep-2026-12-01/daily-briefing-2026-12-01.mp3",
+  "bytes": 11048534,
+  "duration": 1105
  }
 ]
