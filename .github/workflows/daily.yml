@@ -5,14 +5,7 @@ on:
     # UTC, auf ungeraden Minuten (runde Uhrzeiten werden von GitHub am staerksten verzoegert).
     # Mehrere Eintraege, weil geplante Laeufe stundenlang spaet starten koennen. Der Guard laesst den
     # ersten Lauf ab 05:00 Berlin durch und alle weiteren aus, sobald die Folge des Tages existiert.
-    - cron: "11 2 * * *"
-    - cron: "41 2 * * *"
-    - cron: "11 3 * * *"
-    - cron: "41 3 * * *"
-    - cron: "11 4 * * *"
-    - cron: "41 4 * * *"
-    - cron: "17 6 * * *"
-  workflow_dispatch:
+    - ##
     inputs:
       force:
         description: "Auch ausfuehren, wenn heute schon eine Folge existiert"
